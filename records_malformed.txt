@@ -1,0 +1,8 @@
+R001|Sample One|5
+
+R002|Sample Two
+R003|Sample Three|abc
+R004|Sample Four|0
+R005|Sample Five|7
+R001|Duplicate Name|3
+R006|Sample|Six|4
